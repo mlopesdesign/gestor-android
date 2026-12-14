@@ -1,3 +1,5 @@
+> **TRAVAS DO MARCIO:** valem neste projeto. Estão no topo de `E:\Projetos\CLAUDE\PADRAO-MARCIO-CLAUDE.md` (seção TRAVAS DO MARCIO). Não copiar aqui.
+
 # AGENTS — App Android `Gestor de Demandas`
 
 > App Android que consome a **API REST do plugin WP `gestor-api`** (hospedada em `tools.mlopesdesign.com.br`).
