@@ -38,3 +38,7 @@ Thumbs.db
 .tools/
 jdk*.zip
 *.zip.bak
+
+# Arquivos internos de trabalho (nao publicar)
+/AGENTS.md
+/REGISTRO_ACOES.md
